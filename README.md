@@ -1,4 +1,4 @@
-# 👁️ EchoVision: AI-Powered Audio Narrator
+# 👁️ Sonic-YOLO-Detector : AI-Powered Audio Narrator
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![YOLOv8](https://img.shields.io/badge/YOLOv8-00FFFF?style=for-the-badge&logo=unrealengine&logoColor=white)
@@ -6,7 +6,7 @@
 
 > **"Bridging the gap between seeing and hearing through Artificial Intelligence."**
 
-EchoVision is a real-time computer vision application that identifies objects in a video stream and narrates them out loud. Designed with accessibility in mind, it turns a standard webcam into an intelligent pair of eyes for the visually impaired.
+Sonic-YOLO-Detector is a real-time computer vision application that identifies objects in a video stream and narrates them out loud. Designed with accessibility in mind, it turns a standard webcam into an intelligent pair of eyes for the visually impaired.
 
 ---
 
