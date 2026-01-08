@@ -1,0 +1,15 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Environments
+.venv/
+env/
+venv/
+
+# YOLO weights (Don't upload these, they are big files)
+*.pt
+
+# System files
+.DS_Store
+Thumbs.db
